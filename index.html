@@ -587,7 +587,7 @@
     if(posts.length <= PER) return;
     var pages = Math.ceil(posts.length / PER);
     var last = posts[posts.length - 1];
-    var nav = document.createElement('nav'); nav.className = 'pg'; nav.setAttribute('aria-label', '글 목록 페이지');
+    var nav = document.createElement('div'); nav.className = 'pg'; nav.setAttribute('role', 'navigation'); nav.setAttribute('aria-label', '글 목록 페이지');
     var info = document.createElement('p'); info.className = 'pg-info';
     last.parentNode.insertBefore(info, last.nextSibling);
     last.parentNode.insertBefore(nav, info);
